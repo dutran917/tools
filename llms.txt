@@ -1,10 +1,15 @@
 # Smart SaaS & Creator Tools Hub
 
-> Free interactive browser calculators and independent side-by-side software comparisons for YouTube creators, podcasters, indie hackers, and small businesses.
+> Free interactive browser calculators, Bulk B2B Cloud APIs / MCP Actors, and independent side-by-side software comparisons for agencies, AI engineers, e-commerce teams, and creators.
 
-## Official Hosted Cloud APIs & MCP Actors on Apify Store (by @dutran917)
-- [AI-SEO / GEO Citation Auditor & llms.txt Generator Actor](https://apify.com/dutran917/apify-geo-llmstxt-auditor): Cloud API & MCP tool that audits 16 AI crawlers in robots.txt, scores GEO readiness (0-100), and generates /llms.txt + /llms-full.txt automatically.
-- [YouTube Outlier Video, Viral Velocity & Title Formula Analyzer Actor](https://apify.com/dutran917/apify-youtube-outlier-analyzer): Cloud API & MCP tool that extracts breakout YouTube outlier videos (3x-20x niche daily view velocity) and reusable viral hook templates without a YouTube API key.
+## Official Bulk B2B Hosted Cloud APIs & MCP Actors on Apify Store (by @dutran917)
+- [Apify Creator Storefront (@dutran917)](https://apify.com/dutran917): Complete portfolio of 5 Pay-Per-Event B2B data enrichment, e-commerce intelligence, RAG Markdown, GEO, and YouTube analytics Actors.
+- [Bulk B2B Website Email, Social & Tech Stack Enricher](https://apify.com/dutran917/b2b-website-contact-tech-enricher): Enrich 100-10,000+ company domains in parallel with verified contact emails, phones, social profiles, CMS/tech stack, and missing ad pixel agency pitch signals ($5.00 / 1,000 domains).
+- [Bulk Shopify Store Product Catalog, Pricing & Stock Spy](https://apify.com/dutran917/shopify-product-catalog-price-spy): Extract complete product catalogs, variant prices, discounts, stock availability, SKUs, vendors, and high-res images from 1-500+ Shopify stores ($1.50 / 1,000 products).
+- [Bulk Website & Docs Sitemap-to-Markdown RAG Extractor](https://apify.com/dutran917/sitemap-to-markdown-rag-extractor): Convert entire documentation sites, sitemaps, and knowledge bases (100-10,000+ pages) into clean, token-efficient LLM Markdown with word and token counts for RAG, Vector DBs, and MCP AI Agents ($3.00 / 1,000 pages).
+- [AI-SEO / GEO Citation Auditor & llms.txt Bulk Generator](https://apify.com/dutran917/apify-geo-llmstxt-auditor): Bulk audit 100-5,000+ client websites for ChatGPT/Perplexity citation readiness (GEO), 16 AI crawlers in robots.txt, B2B contact emails, and auto-generate ready-to-host /llms.txt files ($15.00 / 1,000 pages).
+- [YouTube Outlier Video, Viral Velocity & Hook Formula Finder](https://apify.com/dutran917/apify-youtube-outlier-analyzer): Extract breakout YouTube outlier videos (3x-20x niche daily view velocity) and reusable viral hook templates without a YouTube API key ($5.00 / 1,000 outliers).
+- [Full B2B Cloud APIs & MCP Comparison Guide](https://dutran917.github.io/tools/apify-b2b-cloud-apis/): Side-by-side pricing and integration guide for all 5 Apify Store B2B Cloud Actors.
 
 ## Free Interactive Browser Tools (No Login Required)
 - [Free YouTube Script Timer & AI Voiceover Cost Calculator](https://dutran917.github.io/tools/voiceover-calculator/): Calculate exact speaking time at 135-175 WPM, 60-second YouTube Shorts fit, and free AI voiceover character quotas.

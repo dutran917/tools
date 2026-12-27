@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5 Bulk B2B Web Data, Shopify, GEO & RAG Cloud APIs on Apify Store</title>
+  <meta name="description" content="Bulk B2B email & ad-pixel enrichment, Shopify catalog & price spy, Sitemap-to-Markdown RAG extractor, GEO llms.txt auditor, and YouTube outlier APIs." />
+  <link rel="canonical" href="https://dutran917.github.io/tools/apify-b2b-cloud-apis/" />
+  <meta property="og:title" content="5 Bulk B2B Web Data, Shopify, GEO & RAG Cloud APIs on Apify Store" />
+  <meta property="og:description" content="Bulk B2B email & ad-pixel enrichment, Shopify catalog & price spy, Sitemap-to-Markdown RAG extractor, GEO llms.txt auditor, and YouTube outlier APIs." />
+  <meta property="og:url" content="https://dutran917.github.io/tools/apify-b2b-cloud-apis/" />
+  <meta property="og:type" content="website" />
+  
+  <style>
+:root {
+  --bg: #090d16;
+  --card: #111827;
+  --border: #263248;
+  --accent: #10b981;
+  --accent-dark: #059669;
+  --gold: #facc15;
+  --blue: #38bdf8;
+  --text: #f8fafc;
+  --muted: #94a3b8;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: radial-gradient(circle at 50% 0%, #131c31 0%, var(--bg) 60%);
+  color: var(--text);
+  line-height: 1.6;
+  padding-bottom: 64px;
+}
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
+nav.topnav {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 10px; padding: 14px 0; border-bottom: 1px solid var(--border); margin-bottom: 24px;
+  font-size: 13.5px;
+}
+nav.topnav a { color: #cbd5e1; text-decoration: none; font-weight: 600; }
+nav.topnav a:hover { color: var(--accent); }
+.nav-links { display: flex; flex-wrap: wrap; gap: 14px; }
+.pill {
+  display: inline-block; background: rgba(16, 185, 129, 0.14); border: 1px solid rgba(16, 185, 129, 0.45);
+  color: #6ee7b7; font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 999px;
+  text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 10px;
+}
+h1 { font-size: clamp(24px, 4.5vw, 34px); font-weight: 800; line-height: 1.2; margin-bottom: 10px; }
+h2 { font-size: 21px; font-weight: 750; margin: 26px 0 10px; color: #fff; }
+h3 { font-size: 17px; font-weight: 700; margin: 18px 0 8px; color: #e2e8f0; }
+p.lead { color: var(--muted); font-size: 16px; margin-bottom: 22px; }
+.box {
+  background: var(--card); border: 1px solid var(--border); border-radius: 18px;
+  padding: 20px; margin-bottom: 20px;
+}
+textarea, input[type="text"], input[type="number"], select {
+  width: 100%; background: #0b1120; border: 1.5px solid #334155; color: #fff;
+  font-size: 15px; padding: 12px 14px; border-radius: 12px; outline: none; font-family: inherit;
+}
+textarea:focus, input:focus, select:focus { border-color: var(--accent); }
+label { display: block; font-size: 13px; font-weight: 700; color: #cbd5e1; margin-bottom: 6px; }
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin: 16px 0; }
+.stat-card {
+  background: #0d1424; border: 1px solid #24324a; border-radius: 14px; padding: 14px; text-align: center;
+}
+.stat-label { font-size: 12px; color: var(--muted); font-weight: 600; text-transform: uppercase; }
+.stat-val { font-size: 24px; font-weight: 800; color: var(--accent); margin-top: 4px; }
+.cta-banner {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.16) 0%, rgba(17, 24, 39, 0.96) 100%);
+  border: 1.5px solid rgba(16, 185, 129, 0.6); border-radius: 18px; padding: 20px; margin: 20px 0;
+}
+.btn {
+  display: inline-block; background: var(--accent); color: #04130e; font-weight: 800;
+  font-size: 15px; padding: 12px 20px; border-radius: 12px; text-decoration: none;
+  border: none; cursor: pointer; text-align: center; transition: filter 0.15s;
+}
+.btn:hover { filter: brightness(1.08); }
+.btn-full { display: block; width: 100%; }
+table.cmp { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+table.cmp th, table.cmp td { border: 1px solid var(--border); padding: 11px 12px; text-align: left; }
+table.cmp th { background: #162033; color: #7dd3fc; font-weight: 700; }
+table.cmp tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+ul.clean { padding-left: 20px; color: #cbd5e1; margin-bottom: 14px; }
+ul.clean li { margin-bottom: 6px; }
+footer { margin-top: 42px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 12.5px; color: #64748b; text-align: center; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    
+<nav class="topnav">
+  <a href="https://dutran917.github.io/tools/">⚡ Smart SaaS Tools Hub</a>
+  <div class="nav-links">
+    <a href="https://dutran917.github.io/tools/voiceover-calculator/">🎙️ Free Script &amp; Voiceover Timer</a>
+    <a href="https://dutran917.github.io/tools/youtube-roi-calculator/">📈 YouTube ROI &amp; Title Grader</a>
+    <a href="https://dutran917.github.io/tools/funnel-calculator/">🧮 Funnel Conversion Calculator</a>
+    <a href="https://dutran917.github.io/tools/tubemagic-vs-vidiq-2026/">⚔️ Comparisons</a>
+  </div>
+</nav>
+
+    
+    <span class="pill">Hosted Cloud APIs &amp; MCP Tools on Apify Store</span>
+    <h1>5 Bulk B2B Web Data, E-Commerce &amp; AI RAG Cloud APIs (Pay-Per-Event)</h1>
+    <p class="lead">Production-grade HTTP/JSON Cloud Actors &amp; MCP-compatible endpoints hosted on <strong>Apify Store</strong> (<a href="https://apify.com/dutran917" target="_blank" rel="noopener" style="color:#6ee7b7;">apify.com/dutran917</a>) for B2B lead enrichment, Shopify catalog intelligence, RAG Markdown extraction, GEO citation audits, and YouTube outlier discovery.</p>
+
+    <div class="box">
+      <h2>Bulk B2B Pricing &amp; Use-Case Matrix</h2>
+      <table>
+        <thead>
+          <tr><th>Cloud Actor / MCP Tool</th><th>Core Bulk Output</th><th>Pay-Per-Event Price</th><th>Store Endpoint</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Bulk B2B Website Email, Social &amp; Tech Stack Enricher</strong></td>
+            <td>100–10,000+ domains &rarr; verified emails, phones, socials, CMS &amp; missing ad pixels</td>
+            <td>$5.00 / 1,000 domains</td>
+            <td><a href="https://apify.com/dutran917/b2b-website-contact-tech-enricher" target="_blank" rel="noopener" style="color:#7dd3fc; font-weight:700;">Run on Apify &rarr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>Bulk Shopify Store Product Catalog, Pricing &amp; Stock Spy</strong></td>
+            <td>1–500+ Shopify stores &rarr; full variant prices, discounts, stock status, SKUs &amp; images</td>
+            <td>$1.50 / 1,000 products</td>
+            <td><a href="https://apify.com/dutran917/shopify-product-catalog-price-spy" target="_blank" rel="noopener" style="color:#7dd3fc; font-weight:700;">Run on Apify &rarr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>Bulk Website &amp; Docs Sitemap-to-Markdown RAG Extractor</strong></td>
+            <td>100–10,000+ docs/sitemap URLs &rarr; noise-stripped LLM Markdown + word &amp; token counts</td>
+            <td>$3.00 / 1,000 pages</td>
+            <td><a href="https://apify.com/dutran917/sitemap-to-markdown-rag-extractor" target="_blank" rel="noopener" style="color:#7dd3fc; font-weight:700;">Run on Apify &rarr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>AI-SEO / GEO Citation Auditor &amp; llms.txt Bulk Generator</strong></td>
+            <td>Bulk agency GEO readiness score (0–100), 16 AI crawler checks, contact emails &amp; ready-to-host <code>llms.txt</code></td>
+            <td>$15.00 / 1,000 pages</td>
+            <td><a href="https://apify.com/dutran917/apify-geo-llmstxt-auditor" target="_blank" rel="noopener" style="color:#7dd3fc; font-weight:700;">Run on Apify &rarr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>YouTube Outlier Video, Viral Velocity &amp; Hook Formula Finder</strong></td>
+            <td>Ranked 3x–20x breakout YouTube outlier videos &amp; reusable hook templates (zero YouTube API key needed)</td>
+            <td>$5.00 / 1,000 outliers</td>
+            <td><a href="https://apify.com/dutran917/apify-youtube-outlier-analyzer" target="_blank" rel="noopener" style="color:#7dd3fc; font-weight:700;">Run on Apify &rarr;</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="cta-banner">
+      <h3>Try All 5 Cloud Actors Free With Your Monthly $5 Apify Credit</h3>
+      <p style="color:#cbd5e1; margin-top:6px;">Every Apify account includes $5/month in free platform credits — enough to enrich 1,000 B2B company domains or extract 3,300 Shopify products via UI, REST API, n8n, Make, Clay, or Claude/Cursor MCP.</p>
+      <div class="btn-row">
+        <a class="btn-primary" href="https://apify.com/dutran917" target="_blank" rel="noopener">Open @dutran917 Apify Storefront &rarr;</a>
+      </div>
+    </div>
+    
+    <footer>
+      100% Free Creator &amp; SaaS Calculators by Smart SaaS Tools (<a href="https://www.youtube.com/@SmartSaaSTools" style="color:#94a3b8;">@SmartSaaSTools</a>).
+      Some recommended links are partner links at zero extra cost to you.
+    </footer>
+  </div>
+</body>
+</html>
