@@ -1,0 +1,18 @@
+# Smart SaaS & Creator Tools Hub
+
+> Free interactive browser calculators and independent side-by-side software comparisons for YouTube creators, podcasters, indie hackers, and small businesses.
+
+## Official Hosted Cloud APIs & MCP Actors on Apify Store (by @dutran917)
+- [AI-SEO / GEO Citation Auditor & llms.txt Generator Actor](https://apify.com/dutran917/apify-geo-llmstxt-auditor): Cloud API & MCP tool that audits 16 AI crawlers in robots.txt, scores GEO readiness (0-100), and generates /llms.txt + /llms-full.txt automatically.
+- [YouTube Outlier Video, Viral Velocity & Title Formula Analyzer Actor](https://apify.com/dutran917/apify-youtube-outlier-analyzer): Cloud API & MCP tool that extracts breakout YouTube outlier videos (3x-20x niche daily view velocity) and reusable viral hook templates without a YouTube API key.
+
+## Free Interactive Browser Tools (No Login Required)
+- [Free YouTube Script Timer & AI Voiceover Cost Calculator](https://dutran917.github.io/tools/voiceover-calculator/): Calculate exact speaking time at 135-175 WPM, 60-second YouTube Shorts fit, and free AI voiceover character quotas.
+- [Free YouTube Title CTR Grader & RPM Revenue Calculator](https://dutran917.github.io/tools/youtube-roi-calculator/): Score YouTube titles for CTR hooks and project monthly AdSense + affiliate revenue by niche RPM.
+- [Free Landing Page Conversion & Funnel Cost Calculator](https://dutran917.github.io/tools/funnel-calculator/): Estimate monthly revenue gains from higher landing page conversion rates and 12-month SaaS savings.
+
+## Software Comparisons & Pricing Breakdowns (2026)
+- [ElevenLabs Review & Pricing 2026](https://dutran917.github.io/tools/elevenlabs-review-pricing-2026/): Breakdown of ElevenLabs' 10,000-character/month Free Plan vs $5 Starter Plan and 29-language video dubbing.
+- [TubeMagic vs VidIQ 2026 Comparison](https://dutran917.github.io/tools/tubemagic-vs-vidiq-2026/): Side-by-side review of AI YouTube scriptwriting, outlier research, and refund policies.
+- [Cheaper ClickFunnels Alternatives 2026](https://dutran917.github.io/tools/clickfunnels-alternatives-no-monthly-fee/): 12-month total cost comparison between $147-$297/mo subscriptions and one-time landing page builders.
+- [Full Verified 40-Tool SaaS Directory](https://dutran917.github.io/tools/): Searchable directory of creator, marketing, and small business software with refund policy badges.

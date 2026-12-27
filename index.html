@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart SaaS & Creator Tools Directory (2026 Official Links)</title>
+  <meta name="description" content="Official verified links, free trials, and 60-day money-back deals for all 50 tools featured in our YouTube videos." />
+  <style>
+    :root {
+      --bg: #090d16;
+      --card: #111827;
+      --card-hover: #172033;
+      --border: #263248;
+      --accent: #10b981;
+      --accent-glow: rgba(16, 185, 129, 0.18);
+      --gold: #facc15;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at 50% 0%, #131c31 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.45;
+      padding-bottom: 64px;
+    }
+    .wrap { max-width: 940px; margin: 0 auto; padding: 0 16px; }
+    header { padding: 26px 0 16px; text-align: center; }
+    .verified-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      color: #6ee7b7;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 5px 13px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+    h1 { font-size: clamp(22px, 5vw, 32px); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .sub { color: var(--muted); font-size: 14.5px; max-width: 610px; margin: 0 auto; }
+    .sticky-bar {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(9, 13, 22, 0.93);
+      backdrop-filter: blur(12px);
+      padding: 12px 0 10px;
+      border-bottom: 1px solid rgba(38, 50, 72, 0.7);
+      margin-bottom: 18px;
+    }
+    .search-box { position: relative; margin-bottom: 10px; }
+    .search-box input {
+      width: 100%; background: #131b2e; border: 2px solid #2d3c59; color: #fff;
+      font-size: 16px; padding: 13px 16px 13px 44px; border-radius: 14px; outline: none;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .search-box input:focus { border-color: var(--accent); box-shadow: 0 0 0 4px var(--accent-glow); }
+    .search-icon { position: absolute; left: 15px; top: 50%; transform: translateY(-50%); color: var(--muted); font-size: 18px; pointer-events: none; }
+    .tabs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab {
+      flex: 0 0 auto; background: #131b2e; border: 1px solid var(--border); color: #cbd5e1;
+      font-size: 13px; font-weight: 600; padding: 7px 14px; border-radius: 999px; cursor: pointer; transition: all 0.15s;
+    }
+    .tab.active { background: var(--accent); border-color: var(--accent); color: #06120e; font-weight: 700; }
+    .section-label {
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 12.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;
+      color: var(--gold); margin: 8px 0 12px;
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(285px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 16px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      transition: transform 0.14s, border-color 0.14s, background 0.14s;
+    }
+    .card:hover { background: var(--card-hover); border-color: #3b4f73; transform: translateY(-2px); }
+    .card.featured-card {
+      border-color: rgba(250, 204, 21, 0.48);
+      background: linear-gradient(180deg, rgba(250, 204, 21, 0.06) 0%, var(--card) 44%);
+    }
+    .card.live-card {
+      border-color: rgba(16, 185, 129, 0.65);
+      background: linear-gradient(180deg, rgba(16, 185, 129, 0.09) 0%, var(--card) 46%);
+    }
+    .card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+    .code-badge {
+      background: #1e293b; border: 1px solid #38bdf8; color: #7dd3fc;
+      font-size: 12.5px; font-weight: 800; padding: 3px 10px; border-radius: 8px;
+    }
+    .hot-tag {
+      background: rgba(250, 204, 21, 0.16); color: var(--gold);
+      font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px;
+    }
+    .live-tag {
+      background: rgba(16, 185, 129, 0.2); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.45);
+      font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 999px;
+    }
+    .card h2 { font-size: 17.5px; font-weight: 750; color: #fff; margin-bottom: 5px; }
+    .video-ref {
+      font-size: 11.5px; color: #a7f3d0; background: rgba(16, 185, 129, 0.1);
+      border-left: 3px solid var(--accent); padding: 5px 8px; border-radius: 6px; margin-bottom: 8px;
+    }
+    .cat-line { font-size: 12px; font-weight: 600; color: #38bdf8; margin-bottom: 8px; }
+    .desc { font-size: 13.5px; color: #cbd5e1; margin-bottom: 12px; }
+    .trust-line {
+      font-size: 12px; font-weight: 700; color: #fde047;
+      background: rgba(250, 204, 21, 0.09); border: 1px dashed rgba(250, 204, 21, 0.35);
+      padding: 7px 10px; border-radius: 10px; margin-bottom: 12px; text-align: center;
+    }
+    .btn {
+      display: block; width: 100%; text-align: center; text-decoration: none;
+      background: var(--accent); color: #04130e; font-weight: 800; font-size: 14px;
+      padding: 11.5px 14px; border-radius: 12px; transition: filter 0.15s;
+    }
+    .btn:hover { filter: brightness(1.08); }
+    .empty { text-align: center; padding: 36px 16px; color: var(--muted); }
+    footer { margin-top: 36px; text-align: center; font-size: 12px; color: #64748b; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="verified-pill">✓ Verified Official Partner Links &amp; Free Creator Calculators</div>
+      <h1>Featured AI, SaaS &amp; Creator Tools</h1>
+      <p class="sub">Just watched one of our YouTube videos? Latest video tools appear right on top — or try our <strong>100% Free Interactive Creator Calculators</strong> below.</p>
+      <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin-top:14px;">
+        <a href="./voiceover-calculator/" style="background:#13233a; border:1px solid #38bdf8; color:#7dd3fc; text-decoration:none; font-size:12.5px; font-weight:700; padding:7px 13px; border-radius:999px;">🎙️ Free Script &amp; Voiceover Timer</a>
+        <a href="./youtube-roi-calculator/" style="background:#13233a; border:1px solid #10b981; color:#6ee7b7; text-decoration:none; font-size:12.5px; font-weight:700; padding:7px 13px; border-radius:999px;">📈 Free YouTube Title &amp; RPM Calculator</a>
+        <a href="./funnel-calculator/" style="background:#13233a; border:1px solid #facc15; color:#fde047; text-decoration:none; font-size:12.5px; font-weight:700; padding:7px 13px; border-radius:999px;">🧮 Free Funnel ROI Calculator</a>
+        <a href="./tubemagic-vs-vidiq-2026/" style="background:#13233a; border:1px solid #a78bfa; color:#ddd6fe; text-decoration:none; font-size:12.5px; font-weight:700; padding:7px 13px; border-radius:999px;">⚔️ TubeMagic vs VidIQ 2026</a>
+        <a href="https://apify.com/dutran917/apify-geo-llmstxt-auditor" target="_blank" rel="noopener" style="background:#06281e; border:1px solid #10b981; color:#6ee7b7; text-decoration:none; font-size:12.5px; font-weight:800; padding:7px 13px; border-radius:999px;">🤖 Our GEO &amp; llms.txt Cloud API (Apify)</a>
+        <a href="https://apify.com/dutran917/apify-youtube-outlier-analyzer" target="_blank" rel="noopener" style="background:#06281e; border:1px solid #10b981; color:#6ee7b7; text-decoration:none; font-size:12.5px; font-weight:800; padding:7px 13px; border-radius:999px;">📊 Our YouTube Outlier API (Apify)</a>
+      </div>
+    </header>
+
+    <div class="sticky-bar">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input id="q" type="search" placeholder="Search tool name, topic, or #number (e.g. #19, computer, deck, voice)..." autocomplete="off" />
+      </div>
+      <div class="tabs" id="tabs">
+        <button class="tab active" data-tab="all">🔥 Latest Videos First (All 50)</button>
+        <button class="tab" data-tab="featured">⭐ Featured in Videos</button>
+        <button class="tab" data-tab="onetime">🛡️ Free Trial / One-Time Fee</button>
+        <button class="tab" data-tab="creators">🎬 Video, Voice &amp; Design</button>
+        <button class="tab" data-tab="marketing">📈 SEO, Funnels &amp; Growth</button>
+        <button class="tab" data-tab="business">💼 Business, Amazon &amp; Sales</button>
+      </div>
+    </div>
+
+    <div class="section-label">
+      <span id="resultLabel">🔥 Synced With Latest YouTube Uploads &amp; Full Directory</span>
+      <span id="countLabel">50 tools</span>
+    </div>
+
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" style="display:none;">No matching tool found — try clearing the search box above.</div>
+
+    <footer>
+      Disclosure: Some links on this page are official partner links at no additional cost to you. Digistore24 digital purchases carry a standard 60-day refund policy.
+    </footer>
+  </div>
+
+  <script>
+    const TOOLS = [{"num": 1, "code": "#01", "id": "viddeos", "name": "Viddeos AI", "cat": "AI Video Production Suite for Marketing Videos, Ads & Faceless Content", "desc": "An all-in-one AI video production platform for marketers, agencies, and faceless creators to turn scripts into polished promo and social videos.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://viddeos.ai/yes/#aff=ductcpffda&cam=ythub", "tab": "marketing", "featured": false, "featRank": 999, "liveVideo": "", "kw": "ai video generator marketing video faceless video promo video tool"}, {"num": 2, "code": "#02", "id": "tubemagic", "name": "Tube Magic", "cat": "AI Tools for YouTube Growth, Video Ideation, Viral Scripts & SEO Optimization", "desc": "An AI YouTube Agent & growth workbench (by Matt Par) that connects to your channel, finds outlier viral video ideas, matches your brand voice for 1-to-20-min scripts, generates AI thumbnails, and optimizes upload metadata — plus MCP support for Claude, ChatGPT & Cursor (30-day money-back guarantee).", "trust": "🔥 Creator Favorite • Claude/Gemini + MCP • 30-Day Money-Back", "url": "https://tubemagic.com/ds#aff=ductcpffda&cam=ythub", "tab": "marketing", "featured": true, "featRank": 0, "liveVideo": "", "kw": "tubemagic youtube script writer faceless youtube tool youtube outlier ideas vidiq alternative youtube seo tool youtube automation"}, {"num": 3, "code": "#03", "id": "expertslides", "name": "ExpertSlides", "cat": "All-in-One PowerPoint Presentation & Pitch Deck Design Add-in", "desc": "A native Microsoft PowerPoint add-in providing thousands of customizable pitch deck slides, infographics, icons, and stock assets inside Office.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://www.digistore24.com/redir/456090/ductcpffda/ythub", "tab": "marketing", "featured": false, "featRank": 999, "liveVideo": "", "kw": "pitch deck tool powerpoint add-in presentation slides slide deck template"}, {"num": 4, "code": "#04", "id": "elevenlabs", "name": "ElevenLabs", "cat": "AI Voice, TTS, Voice Cloning & 29-Language Video Dubbing", "desc": "Industry-leading neural text-to-speech, voice cloning, and 29-language automatic video dubbing studio with a 10,000 character/month free starter tier.", "trust": "✓ Free Starter Tier (10,000 chars/mo) • No Card Required", "url": "https://try.elevenlabs.io/c36vujiqpgpg", "tab": "marketing", "featured": true, "featRank": 1, "liveVideo": "", "kw": "text to speech voiceover tool ai voice cloning video dubbing"}, {"num": 5, "code": "#05", "id": "goldmineseeker", "name": "Goldmine Seeker", "cat": "Domain Name Research & Niche SEO Keyword Discovery Tool", "desc": "A domain research and low-competition niche keyword discovery tool built for domain flippers, local SEO agencies, and niche site builders.", "trust": "🛡️ One-Time Payment (No Monthly Fee) • 60-Day Money-Back", "url": "https://www.digistore24.com/redir/412895/ductcpffda/ythub", "tab": "marketing", "featured": false, "featRank": 999, "liveVideo": "", "kw": "expired domains domain flipping niche domain domain research tool"}, {"num": 6, "code": "#06", "id": "clickdesigns", "name": "ClickDesigns", "cat": "Cloud Graphic Design for YouTube Thumbnails, SaaS Mockups & Marketing Visuals", "desc": "A cloud graphic design tool specialized in 1-click 3D product boxshots, SaaS device mockups, e-covers, funnel graphics, and high-CTR thumbnails.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://clickdesigns.com/dg/cd/#aff=ductcpffda&cam=ythub", "tab": "marketing", "featured": true, "featRank": 5, "liveVideo": "", "kw": "youtube thumbnail tool saas mockup generator product boxshot funnel graphics"}, {"num": 7, "code": "#07", "id": "salesforgepro", "name": "SalesForge Pro", "cat": "High-Converting Landing Page & Sales Funnel Builder Software", "desc": "A conversion-focused landing page builder software designed for marketers, agencies, and online businesses to launch fast sales pages without heavy monthly SaaS bloat.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://salesforgepro.netlify.app/#aff=ductcpffda&cam=ythub", "tab": "marketing", "featured": false, "featRank": 999, "liveVideo": "", "kw": "landing page builder clickfunnels alternative sales page builder funnel builder"}, {"num": 8, "code": "#08", "id": "evidencedrivengrowth", "name": "Master Evidence-Driven Growth", "cat": "Conversion Rate Optimization (CRO) & A/B Experimentation System", "desc": "A practical conversion rate optimization (CRO) and A/B experimentation system for founders, marketers, and SaaS growth teams.", "trust": "🛡️ One-Time Payment (No Monthly Fee) • 60-Day Money-Back", "url": "https://acquitain.com/master-evidence-driven-growth/#aff=ductcpffda&cam=ythub", "tab": "marketing", "featured": false, "featRank": 999, "liveVideo": "", "kw": "conversion rate optimization ab testing course cro framework landing page conversion"}, {"num": 9, "code": "#09", "id": "agentx", "name": "Agent X", "cat": "Autonomous AI Marketing & Business Workflow Agent Platform", "desc": "An autonomous AI agent platform built for digital marketers and solopreneurs to automate repetitive campaign research, outreach, and content tasks.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://getagentx.com/order#aff=ductcpffda&cam=ythub", "tab": "marketing", "featured": false, "featRank": 999, "liveVideo": "", "kw": "ai marketing agent marketing automation tool autonomous marketing"}, {"num": 10, "code": "#10", "id": "fastseohub", "name": "FastSEOHub (Rank in ChatGPT)", "cat": "AI Search Optimization (GEO / AEO) to Rank in ChatGPT & Google AI Overviews", "desc": "An AI SEO & Generative Engine Optimization (GEO) platform that audits websites and optimizes content to get cited in ChatGPT, Perplexity, and Google AI Overviews.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://fastseohub.com/digistore24#aff=ductcpffda&cam=ythub", "tab": "marketing", "featured": false, "featRank": 999, "liveVideo": "", "kw": "rank in chatgpt generative engine optimization ai seo tool geo seo"}, {"num": 11, "code": "#11", "id": "aisidehustle", "name": "The AI Side Hustle System", "cat": "Step-by-Step AI Content & Niche Channel Blueprint for Beginners", "desc": "A structured blueprint showing beginners and side-hustlers how to combine AI workflows with niche blogs and faceless YouTube channels.", "trust": "🛡️ One-Time Payment (No Monthly Fee) • 60-Day Money-Back", "url": "http://www.betterdailyguide.site/ds24/the-ai-side-hustle#aff=ductcpffda&cam=ythub", "tab": "creators", "featured": false, "featRank": 999, "liveVideo": "", "kw": "ai side hustle start faceless youtube monetize ai content"}, {"num": 12, "code": "#12", "id": "listimo", "name": "Listimo Amazon Seller Suite", "cat": "All-in-One Amazon FBA Seller Listing Audit, A+ Copy & PPC Automation Software", "desc": "An all-in-one Amazon seller software that audits ASIN listings, generates studio product photos and A+ copy, diagnoses account errors, and automates Amazon PPC bidding.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://listimo.ai/en/offer.html?utm_source=digistore24&utm_medium=affiliate#aff=ductcpffda&cam=ythub", "tab": "business", "featured": false, "featRank": 999, "liveVideo": "", "kw": "amazon seller tool amazon ppc software helium 10 alternative amazon listing optimization"}, {"num": 13, "code": "#13", "id": "zerotocommission", "name": "From Zero to Commission", "cat": "90-Minute Daily Affiliate Funnel & Traffic Execution Playbook", "desc": "A practical 90-minute daily affiliate marketing playbook and funnel execution system built for beginners aiming for their first consistent online commissions.", "trust": "🛡️ One-Time Payment (No Monthly Fee) • 60-Day Money-Back", "url": "http://www.fromzerotocommission.site/ds24#aff=ductcpffda&cam=ythub", "tab": "marketing", "featured": false, "featRank": 999, "liveVideo": "", "kw": "start affiliate marketing first affiliate sale affiliate marketing blueprint"}, {"num": 14, "code": "#14", "id": "contentconversation", "name": "Content Creation Conversation", "cat": "AI Content Batching & Authentic Brand Automation System for Coaches & Founders", "desc": "An AI content workflow and automation system helping busy founders, coaches, and consultants batch authentic social and email content without sounding robotic.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://www.checkout-ds24.com/redir/589688/ductcpffda/ythub", "tab": "marketing", "featured": false, "featRank": 999, "liveVideo": "", "kw": "content batching system ai content for coaches social media batching"}, {"num": 17, "code": "#17", "id": "writelytic", "name": "Writelytic AI", "cat": "AI Copywriting, Email Sequence & Audience Communication Suite", "desc": "An AI writing and audience-messaging platform built for newsletters, email sequences, and conversion copywriting without generic AI fluff.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://writelytic.com/#aff=ductcpffda&cam=ythub", "tab": "marketing", "featured": false, "featRank": 999, "liveVideo": "", "kw": "ai copywriting tool email sequence writer jasper alternative"}, {"num": 18, "code": "#18", "id": "yourcountant", "name": "Yourcountant Bookkeeping App", "cat": "Simple Mobile-First Bookkeeping, Inventory & Balance Tracker for Small Shops", "desc": "A lightweight mobile-first bookkeeping app helping small shop owners and solo retailers log daily sales, customer balances, and inventory without complex QuickBooks accounting.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://www.digistore24.com/redir/749478/ductcpffda/ythub", "tab": "creators", "featured": true, "featRank": 8, "liveVideo": "", "kw": "quickbooks alternative small business simple bookkeeping app small shop inventory app"}, {"num": 19, "code": "#19", "id": "seniorscomputer", "name": "Master Your Machine in 90 Days", "cat": "Step-by-Step Beginner Computer & Online Safety Video Course for Adults 50+", "desc": "A 90-day plain-English video course teaching everyday computer literacy, file management, and online scam safety in bite-sized lessons for seniors and older adults.", "trust": "🛡️ One-Time Payment (No Monthly Fee) • 60-Day Money-Back", "url": "https://masteryourmachinein90days.com/offer/video-ds24#aff=ductcpffda&cam=ythub", "tab": "creators", "featured": true, "featRank": 6, "liveVideo": "", "kw": "computer course for seniors teach parents computer computer basics for older adults"}, {"num": 20, "code": "#20", "id": "smartwebchat", "name": "Smartwebchat AI Widget", "cat": "Embeddable 24/7 AI Customer Support & Lead Capture Website Chatbot", "desc": "An embeddable AI website support and lead-capture chat widget trained on your business pages to answer visitor questions 24/7.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://www.checkout-ds24.com/redir/726073/ductcpffda/ythub", "tab": "marketing", "featured": false, "featRank": 999, "liveVideo": "", "kw": "ai website chatbot intercom alternative small business customer support chatbot"}, {"num": 21, "code": "#21", "id": "digitalbusinesscards", "name": "Digital-Railways QR & Wallet Business Cards", "cat": "B2B Digital Business Cards for Apple Wallet, Google Wallet & Team QR Analytics", "desc": "A B2B digital business card platform enabling sales teams, realtors, and consultants to share instant QR, Apple Wallet, and Google Wallet contact cards with scan analytics.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://www.checkout-ds24.com/redir/708499/ductcpffda/ythub", "tab": "business", "featured": true, "featRank": 3, "liveVideo": "", "kw": "digital business card apple wallet business card popl alternative"}, {"num": 22, "code": "#22", "id": "bookcoverly", "name": "BookCoverly Cover Designer", "cat": "Amazon KDP Paperback, Ebook & Audiobook Cover Design Software", "desc": "Dedicated book cover design software built for Amazon KDP self-publishers and indie authors to design print-ready paperback, ebook, and audiobook covers without Photoshop.", "trust": "🛡️ One-Time Payment (No Monthly Fee) • 60-Day Money-Back", "url": "https://www.digistore24.com/redir/383879/ductcpffda/ythub", "tab": "creators", "featured": true, "featRank": 10, "liveVideo": "", "kw": "book cover design software kdp book cover maker ebook cover creator"}, {"num": 23, "code": "#23", "id": "tiktokadaccelerator", "name": "TikTok Ad Strategy Accelerator", "cat": "Case-Study Driven TikTok Ads & UGC Scaling Course for Ecommerce Brands", "desc": "A practical video training program with real ecommerce case studies showing DTC brands and media buyers how to structure, test, and scale profitable TikTok Ads.", "trust": "🛡️ One-Time Payment (No Monthly Fee) • 60-Day Money-Back", "url": "https://www.digistore24.com/redir/626995/ductcpffda/ythub", "tab": "marketing", "featured": false, "featRank": 999, "liveVideo": "", "kw": "tiktok ads course how to scale tiktok ads tiktok ads for ecommerce"}, {"num": 25, "code": "#25", "id": "aioperator60", "name": "60-Day AI Business Operator System", "cat": "12 Done-For-You AI Service Blueprints & Client Delivery System for Freelancers", "desc": "A 60-day AI agency operator kit packaging 12 sellable B2B AI service blueprints, pricing calculators, and client delivery SOPs for freelancers and consultants.", "trust": "🛡️ One-Time Payment (No Monthly Fee) • 60-Day Money-Back", "url": "https://aioperator.esr.mobi/digistore/#aff=ductcpffda&cam=ythub", "tab": "skills", "featured": false, "featRank": 999, "liveVideo": "", "kw": "sell ai services ai automation agency blueprint freelance ai consulting"}, {"num": 26, "code": "#26", "id": "lingchat", "name": "LingChat AI Language Coach", "cat": "24/7 Conversational AI Speaking Tutor Across 60+ Languages", "desc": "An interactive conversational AI language tutor allowing learners, expats, and professionals to practice real spoken dialogues with instant grammar feedback in 60+ languages.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://www.lingchat.pro/dg_sale.html#aff=ductcpffda&cam=ythub", "tab": "marketing", "featured": false, "featRank": 999, "liveVideo": "", "kw": "ai language learning app practice speaking spanish ai italki alternative ai language speaking app"}, {"num": 27, "code": "#27", "id": "ai4alltools", "name": "AI4ALL.tools (49+ AI Business Suite)", "cat": "Unified Workspace Bundling 49+ AI Copy, Image, Audio & Funnel Tools", "desc": "A consolidated AI workspace combining 49+ specialized marketing, copywriting, image, voice, and business automation tools under one dashboard instead of separate subscriptions.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://en.ai4all.tools/#aff=ductcpffda&cam=ythub", "tab": "marketing", "featured": true, "featRank": 11, "liveVideo": "", "kw": "all in one ai tools bundle ai subscriptions ai marketing suite"}, {"num": 28, "code": "#28", "id": "dealbotai", "name": "DealBot AI Appointment Setter", "cat": "One-Time-Fee Omnichannel AI Booking Bot for WhatsApp, Instagram, SMS & Email", "desc": "A one-time-fee AI appointment-booking assistant for local service businesses and clinics that replies instantly across WhatsApp, Instagram DM, SMS, and web chat.", "trust": "🛡️ One-Time Payment (No Monthly Fee) • 60-Day Money-Back", "url": "https://www.checkout-ds24.com/redir/724771/ductcpffda/ythub", "tab": "marketing", "featured": true, "featRank": 9, "liveVideo": "", "kw": "whatsapp booking bot ai appointment setter instagram dm automation local business"}, {"num": 29, "code": "#29", "id": "listready", "name": "ListReady Offline Lead Cleaner", "cat": "Local Mac & Windows Desktop CSV Lead Cleaning, Deduplication & Formatting Tool", "desc": "A privacy-first desktop app for Mac and Windows that cleans, deduplicates, normalizes, and audits huge CSV lead exports locally without uploading client data to the cloud.", "trust": "🛡️ One-Time Payment (No Monthly Fee) • 60-Day Money-Back", "url": "https://getlistready.netlify.app/#aff=ductcpffda&cam=ythub", "tab": "marketing", "featured": true, "featRank": 7, "liveVideo": "", "kw": "clean email list csv deduplicate csv tool offline lead list cleaner"}, {"num": 30, "code": "#30", "id": "qascrumcourse", "name": "Software Testing Mastery in Scrum", "cat": "Practical QA Engineering & Agile Scrum Software Testing Career Course", "desc": "A hands-on QA training program teaching test case design, bug reporting, and software testing inside real Agile Scrum sprints for career switchers entering tech.", "trust": "🛡️ One-Time Payment (No Monthly Fee) • 60-Day Money-Back", "url": "https://www.digistore24.com/redir/617455/ductcpffda/ythub", "tab": "skills", "featured": false, "featRank": 999, "liveVideo": "", "kw": "learn qa testing switch to qa engineer software testing course beginner"}, {"num": 31, "code": "#31", "id": "reelforgestudio", "name": "ReelForge Studio Desktop", "cat": "Portable Windows Desktop Faceless Short-Form Video Batch Creator", "desc": "A portable Windows desktop utility that batches faceless vertical videos for YouTube Shorts, Reels, and TikTok without monthly cloud rendering watermarks.", "trust": "🛡️ One-Time Payment (No Monthly Fee) • 60-Day Money-Back", "url": "https://www.checkout-ds24.com/redir/735866/ductcpffda/ythub", "tab": "creators", "featured": true, "featRank": 2, "liveVideo": "", "kw": "faceless shorts software batch create shorts desktop automated reels maker"}, {"num": 32, "code": "#32", "id": "billmatik", "name": "BillMatik AI Restaurant OS", "cat": "Lightweight Cloud POS, Table Billing & Operations Software for Independent Restaurants", "desc": "A modern restaurant operating system and billing platform helping independent cafes and restaurants manage orders, table checks, and daily margins without expensive POS hardware.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://www.checkout-ds24.com/redir/698975/ductcpffda/ythub", "tab": "business", "featured": false, "featRank": 999, "liveVideo": "", "kw": "restaurant pos alternative cafe billing software small restaurant management software"}, {"num": 33, "code": "#33", "id": "usimmigrationpro", "name": "US Immigration Survival PRO Bundle", "cat": "Step-by-Step US Visa, Relocation Checklist & Newcomer Resource Portal", "desc": "A practical US relocation and immigration survival guidebook, document checklist, and newcomer resource portal for families and professionals moving to the United States.", "trust": "🛡️ One-Time Payment (No Monthly Fee) • 60-Day Money-Back", "url": "https://www.publishmint.site/funnels/US-immigration#aff=ductcpffda&cam=ythub", "tab": "creators", "featured": false, "featRank": 999, "liveVideo": "", "kw": "moving to the us checklist us immigration guide relocating to usa paperwork"}, {"num": 34, "code": "#34", "id": "myrankflow", "name": "MyRankFlow White-Label SEO Panel", "cat": "Turnkey White-Label SEO Storefront & Client Reporting Portal for Web Agencies", "desc": "A white-label SEO services storefront hosted on your own agency subdomain with automated fulfillment tracking and clean client CSV/PDF reporting.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://www.checkout-ds24.com/redir/725875/ductcpffda/ythub", "tab": "marketing", "featured": false, "featRank": 999, "liveVideo": "", "kw": "white label seo platform resell seo services web design seo client portal"}, {"num": 35, "code": "#35", "id": "scrumaccelerator", "name": "Scrum Career Accelerator (27-Course Bundle)", "cat": "Agile Project Management & PSM I Scrum Master Exam Prep 27-Course Bundle", "desc": "A comprehensive 27-course Agile and Scrum Master training bundle with PSM I certification prep and real sprint ceremony playbooks.", "trust": "🛡️ One-Time Payment (No Monthly Fee) • 60-Day Money-Back", "url": "https://www.digistore24.com/redir/736035/ductcpffda/ythub", "tab": "creators", "featured": false, "featRank": 999, "liveVideo": "", "kw": "psm 1 exam prep become a scrum master scrum certification course"}, {"num": 37, "code": "#37", "id": "pagebuilderusa", "name": "BuildPage USA No-Fee Funnel App", "cat": "Lightweight Web App Landing Page Builder Without Monthly Hosting Lock-In", "desc": "A fast browser-based landing page builder allowing freelancers and local marketers to export clean HTML funnel pages without recurring $97/mo builder fees.", "trust": "🛡️ One-Time Payment (No Monthly Fee) • 60-Day Money-Back", "url": "https://pagebuilder-usa.netlify.app/#aff=ductcpffda&cam=ythub", "tab": "marketing", "featured": true, "featRank": 4, "liveVideo": "", "kw": "no monthly fee landing page export html landing page builder unbounce alternative cheap"}, {"num": 38, "code": "#38", "id": "databloom", "name": "Databloom AI Study & Exam Retention App", "cat": "AI Active-Recall Flashcard & Exam Prep Software for University & Med/Law Students", "desc": "An AI study workspace that converts lecture PDFs and notes into active-recall quizzes and spaced-repetition plans so students retain complex exam material faster.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://databloom.app/digistore#aff=ductcpffda&cam=ythub", "tab": "skills", "featured": false, "featRank": 999, "liveVideo": "", "kw": "ai study tool pdf to flashcards ai anki alternative ai exam study app"}, {"num": 39, "code": "#39", "id": "fearlessphone", "name": "Fearless Phone Fanatic (Cold Calling Kit)", "cat": "Cold-Calling Anxiety Reset Audio, Objection Cheatsheets & SDR Playbook", "desc": "A practical audio training, objection-handling desk cheatsheet, and mindset toolkit helping B2B SDRs, realtors, and founders eliminate cold-calling hesitation.", "trust": "🛡️ One-Time Payment (No Monthly Fee) • 60-Day Money-Back", "url": "https://www.checkout-ds24.com/redir/615548/ductcpffda/ythub", "tab": "creators", "featured": false, "featRank": 999, "liveVideo": "", "kw": "cold calling anxiety afraid of cold calling sdr cold call tips overcome phone fear sales"}, {"num": 40, "code": "#40", "id": "claritrix", "name": "Claritrix B2B Decision Scorecards", "cat": "Weighted Vendor Evaluation & Hiring Decision Matrix Software for B2B Teams", "desc": "A quantitative decision-matrix SaaS that turns messy vendor RFP comparisons, software selection, and executive hiring debates into auditable weighted scorecards.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://claritrix.io/ds24#aff=ductcpffda&cam=ythub", "tab": "business", "featured": false, "featRank": 999, "liveVideo": "", "kw": "vendor evaluation matrix weighted decision matrix tool rfp scoring software"}, {"num": 41, "code": "#41", "id": "fontilo", "name": "Fontilo Lettering Generator Plus", "cat": "Browser Typography, Merch Lettering & Print-on-Demand Quote Design App", "desc": "A browser-based custom lettering and typography composition generator built for Print-on-Demand sellers, Cricut crafters, and social designers.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://www.digistore24.com/redir/359713/ductcpffda/ythub", "tab": "creators", "featured": false, "featRank": 999, "liveVideo": "", "kw": "lettering generator tshirt typography tool print on demand font design"}, {"num": 47, "code": "#47", "id": "aibookwriter", "name": "AI Book Writer Desktop", "cat": "Structured Non-Fiction & KDP Manuscript Outlining & Drafting Software", "desc": "A structured book-drafting desktop application helping non-fiction authors, coaches, and KDP publishers organize chapters and turn outlines into complete manuscripts.", "trust": "🛡️ One-Time Payment (No Monthly Fee) • 60-Day Money-Back", "url": "https://www.digistore24.com/redir/588740/ductcpffda/ythub", "tab": "creators", "featured": false, "featRank": 999, "liveVideo": "", "kw": "nonfiction book writing software kdp book writer tool write ebook faster"}, {"num": 48, "code": "#48", "id": "noregretdecision", "name": "No-Regret Decision System 2.0", "cat": "Offline Browser Decision Desk & Structured Career/Project Evaluation Kit", "desc": "An offline browser-run decision workspace and fillable evaluation kit helping professionals compare high-stakes career, relocation, and business choices objectively.", "trust": "🛡️ One-Time Payment (No Monthly Fee) • 60-Day Money-Back", "url": "https://www.checkout-ds24.com/redir/674411/ductcpffda/ythub", "tab": "business", "featured": false, "featRank": 999, "liveVideo": "", "kw": "career decision framework decision making template overthinking career choice tool"}, {"num": 49, "code": "#49", "id": "hostai", "name": "HostAI Airbnb Listing Optimizer", "cat": "AI Airbnb & VRBO Listing Title, Description & Booking Conversion Optimizer", "desc": "A specialized AI tool built for Airbnb and short-term rental hosts to rewrite sluggish listing titles and amenity descriptions for higher search CTR and bookings.", "trust": "🛡️ Official Partner Deal • 60-Day Money-Back Guarantee", "url": "https://www.checkout-ds24.com/redir/737758/ductcpffda/ythub", "tab": "creators", "featured": false, "featRank": 999, "liveVideo": "", "kw": "airbnb listing optimization improve airbnb bookings airbnb title generator"}];
+    const grid = document.getElementById('grid');
+    const empty = document.getElementById('empty');
+    const qInput = document.getElementById('q');
+    const countLabel = document.getElementById('countLabel');
+    let currentTab = 'all';
+
+    function esc(s) {
+      const d = document.createElement('div');
+      d.textContent = s || '';
+      return d.innerHTML;
+    }
+
+    function render() {
+      const rawQ = (qInput.value || '').trim().toLowerCase();
+      const numQ = rawQ.replace(/^#0*/, '');
+      let list = TOOLS.filter((t) => {
+        if (currentTab === 'featured' && !t.featured && !t.liveVideo) return false;
+        if (currentTab === 'onetime' && !/Free|One-Time/i.test(t.trust)) return false;
+        if (!['all', 'featured', 'onetime'].includes(currentTab) && t.tab !== currentTab) return false;
+        if (!rawQ) return true;
+        if (rawQ.startsWith('#') && String(t.num) === numQ) return true;
+        if (/^\d+$/.test(rawQ) && String(t.num) === String(Number(rawQ))) return true;
+        const hay = `${t.code} ${t.name} ${t.cat} ${t.desc} ${t.kw} ${t.liveVideo}`.toLowerCase();
+        return hay.includes(rawQ);
+      });
+
+      list.sort((a, b) => {
+        if (!rawQ && currentTab === 'all') {
+          const aLive = a.liveRank || 9999;
+          const bLive = b.liveRank || 9999;
+          if (aLive !== bLive) return aLive - bLive;
+          if (a.featured !== b.featured) return a.featured ? -1 : 1;
+          if (a.featured && b.featured) return a.featRank - b.featRank;
+        }
+        return a.num - b.num;
+      });
+
+      countLabel.textContent = `${list.length} tool${list.length === 1 ? '' : 's'}`;
+      if (!list.length) {
+        grid.innerHTML = '';
+        empty.style.display = 'block';
+        return;
+      }
+      empty.style.display = 'none';
+      grid.innerHTML = list.map((t) => `
+        <article class="card ${t.liveVideo ? 'live-card' : (t.featured ? 'featured-card' : '')}">
+          <div>
+            <div class="card-top">
+              <span class="code-badge">Tool ${esc(t.code)}</span>
+              ${t.liveVideo ? '<span class="live-tag">🟢 Latest Video</span>' : (t.featured ? '<span class="hot-tag">🔥 Featured in Video</span>' : '')}
+            </div>
+            <h2>${esc(t.name)}</h2>
+            ${t.liveVideo ? `<div class="video-ref">🎬 Featured in: "${esc(t.liveVideo)}"</div>` : ''}
+            <div class="cat-line">${esc(t.cat)}</div>
+            <p class="desc">${esc(t.desc)}</p>
+          </div>
+          <div>
+            <div class="trust-line">${esc(t.trust)}</div>
+            <a class="btn" href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">
+              Open Official ${esc(t.name)} Page &rarr;
+            </a>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // Live YouTube RSS Sync: automatically floats tools from the newest uploads on CH3 & CH2 to Position #1!
+    async function syncLiveYouTubeUploads() {
+      const channels = [
+        'UCiTQm97ao_lDFlyy_02yrqg', // @SmartSaaSTools (CH3)
+        'UC2XZv6YKKJVj7-_MKp44wsA'  // @dutranquoc2992 (CH2)
+      ];
+      try {
+        const feeds = await Promise.all(
+          channels.map((cid) =>
+            fetch('https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent('https://www.youtube.com/feeds/videos.xml?channel_id=' + cid))
+              .then((r) => (r.ok ? r.json() : null))
+              .catch(() => null)
+          )
+        );
+        const allVideos = [];
+        for (const f of feeds) {
+          for (const it of (f && f.items) || []) {
+            allVideos.push(it);
+          }
+        }
+        allVideos.sort((a, b) => new Date(b.pubDate || 0) - new Date(a.pubDate || 0));
+
+        let rankCounter = 1;
+        for (const vid of allVideos.slice(0, 10)) {
+          const blob = `${vid.title || ''} ${vid.description || ''}`;
+          const codeMatch = blob.match(/Tool\s*#0*(\d{1,2})/i);
+          let matched = null;
+          if (codeMatch) {
+            const n = Number(codeMatch[1]);
+            matched = TOOLS.find((t) => t.num === n);
+          }
+          if (!matched) {
+            const low = blob.toLowerCase();
+            matched = TOOLS.find((t) => low.includes(t.name.toLowerCase().split('(')[0].trim()));
+          }
+          if (matched && !matched.liveRank) {
+            matched.liveRank = rankCounter++;
+            const rawTitle = String(vid.title || '').replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"');
+            matched.liveVideo = rawTitle.replace(/#shorts/gi, '').trim().slice(0, 68);
+          }
+        }
+        if (rankCounter > 1) render();
+      } catch (e) {}
+    }
+
+    qInput.addEventListener('input', render);
+    document.getElementById('tabs').addEventListener('click', (e) => {
+      const btn = e.target.closest('.tab');
+      if (!btn) return;
+      document.querySelectorAll('.tab').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentTab = btn.dataset.tab;
+      render();
+    });
+
+    const params = new URLSearchParams(window.location.search);
+    const initQ = params.get('q') || (window.location.hash ? window.location.hash.slice(1) : '');
+    if (initQ) qInput.value = decodeURIComponent(initQ);
+    render();
+    syncLiveYouTubeUploads();
+  </script>
+</body>
+</html>
