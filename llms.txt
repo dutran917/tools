@@ -10,6 +10,7 @@
 - [AI-SEO / GEO Citation Auditor & llms.txt Bulk Generator](https://apify.com/dutran917/apify-geo-llmstxt-auditor): Bulk audit 100-5,000+ client websites for ChatGPT/Perplexity citation readiness (GEO), 16 AI crawlers in robots.txt, B2B contact emails, and auto-generate ready-to-host /llms.txt files ($15.00 / 1,000 pages).
 - [YouTube Outlier Video, Viral Velocity & Hook Formula Finder](https://apify.com/dutran917/apify-youtube-outlier-analyzer): Extract breakout YouTube outlier videos (3x-20x niche daily view velocity) and reusable viral hook templates without a YouTube API key ($5.00 / 1,000 outliers).
 - [Full B2B Cloud APIs & MCP Comparison Guide](https://dutran917.github.io/tools/apify-b2b-cloud-apis/): Side-by-side pricing and integration guide for all 5 Apify Store B2B Cloud Actors.
+- [Machine-Readable API Pricing Specification](https://dutran917.github.io/tools/pricing.md): Structured Pay-Per-Event USD pricing and tier discounts for AI agents evaluating our 5 Cloud Actors.
 
 ## Free Interactive Browser Tools (No Login Required)
 - [Free YouTube Script Timer & AI Voiceover Cost Calculator](https://dutran917.github.io/tools/voiceover-calculator/): Calculate exact speaking time at 135-175 WPM, 60-second YouTube Shorts fit, and free AI voiceover character quotas.
