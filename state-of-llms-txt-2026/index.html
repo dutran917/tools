@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 State of /llms.txt & AI Crawler Adoption Across 60 Top SaaS Sites</title>
+  <meta name="description" content="Original empirical audit of 60 top SaaS & AI websites: 91.5% now serve a verified root /llms.txt file and average 91.7/100 on GEO readiness." />
+  <link rel="canonical" href="https://dutran917.github.io/tools/state-of-llms-txt-2026/" />
+  <meta property="og:title" content="2026 State of /llms.txt & AI Crawler Adoption Across 60 Top SaaS Sites" />
+  <meta property="og:description" content="Original empirical audit of 60 top SaaS & AI websites: 91.5% now serve a verified root /llms.txt file and average 91.7/100 on GEO readiness." />
+  <meta property="og:url" content="https://dutran917.github.io/tools/state-of-llms-txt-2026/" />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://dutran917.github.io/tools/#org", "name": "Smart SaaS Tools & B2B Cloud APIs", "url": "https://dutran917.github.io/tools/", "sameAs": ["https://github.com/dutran917", "https://apify.com/dutran917", "https://apify.com/dutran917/b2b-website-contact-tech-enricher", "https://apify.com/dutran917/shopify-product-catalog-price-spy", "https://apify.com/dutran917/sitemap-to-markdown-rag-extractor", "https://apify.com/dutran917/apify-geo-llmstxt-auditor", "https://apify.com/dutran917/apify-youtube-outlier-analyzer", "https://www.youtube.com/@SmartSaaSTools", "https://bsky.app/profile/ductcp.bsky.social"]}, {"@type": "Article", "headline": "2026 State of /llms.txt & AI Crawler Adoption Across 60 Top SaaS Sites", "description": "Original empirical audit of 60 top SaaS & AI websites: 91.5% now serve a verified root /llms.txt file and average 91.7/100 on GEO readiness.", "url": "https://dutran917.github.io/tools/state-of-llms-txt-2026/", "datePublished": "2026-12-27", "dateModified": "2026-12-28", "author": {"@type": "Person", "name": "Du Trần", "url": "https://github.com/dutran917"}, "publisher": {"@id": "https://dutran917.github.io/tools/#org"}}]}</script>
+  <style>
+:root {
+  --bg: #090d16;
+  --card: #111827;
+  --border: #263248;
+  --accent: #10b981;
+  --accent-dark: #059669;
+  --gold: #facc15;
+  --blue: #38bdf8;
+  --text: #f8fafc;
+  --muted: #94a3b8;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+  background: radial-gradient(circle at 50% 0%, #131c31 0%, var(--bg) 60%);
+  color: var(--text);
+  line-height: 1.6;
+  padding-bottom: 64px;
+}
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
+nav.topnav {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 10px; padding: 14px 0; border-bottom: 1px solid var(--border); margin-bottom: 24px;
+  font-size: 13.5px;
+}
+nav.topnav a { color: #cbd5e1; text-decoration: none; font-weight: 600; }
+nav.topnav a:hover { color: var(--accent); }
+.nav-links { display: flex; flex-wrap: wrap; gap: 14px; }
+.pill {
+  display: inline-block; background: rgba(16, 185, 129, 0.14); border: 1px solid rgba(16, 185, 129, 0.45);
+  color: #6ee7b7; font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 999px;
+  text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 10px;
+}
+h1 { font-size: clamp(24px, 4.5vw, 34px); font-weight: 800; line-height: 1.2; margin-bottom: 10px; }
+h2 { font-size: 21px; font-weight: 750; margin: 26px 0 10px; color: #fff; }
+h3 { font-size: 17px; font-weight: 700; margin: 18px 0 8px; color: #e2e8f0; }
+p.lead { color: var(--muted); font-size: 16px; margin-bottom: 22px; }
+.box {
+  background: var(--card); border: 1px solid var(--border); border-radius: 18px;
+  padding: 20px; margin-bottom: 20px;
+}
+textarea, input[type="text"], input[type="number"], select {
+  width: 100%; background: #0b1120; border: 1.5px solid #334155; color: #fff;
+  font-size: 15px; padding: 12px 14px; border-radius: 12px; outline: none; font-family: inherit;
+}
+textarea:focus, input:focus, select:focus { border-color: var(--accent); }
+label { display: block; font-size: 13px; font-weight: 700; color: #cbd5e1; margin-bottom: 6px; }
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin: 16px 0; }
+.stat-card {
+  background: #0d1424; border: 1px solid #24324a; border-radius: 14px; padding: 14px; text-align: center;
+}
+.stat-label { font-size: 12px; color: var(--muted); font-weight: 600; text-transform: uppercase; }
+.stat-val { font-size: 24px; font-weight: 800; color: var(--accent); margin-top: 4px; }
+.cta-banner {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.16) 0%, rgba(17, 24, 39, 0.96) 100%);
+  border: 1.5px solid rgba(16, 185, 129, 0.6); border-radius: 18px; padding: 20px; margin: 20px 0;
+}
+.btn {
+  display: inline-block; background: var(--accent); color: #04130e; font-weight: 800;
+  font-size: 15px; padding: 12px 20px; border-radius: 12px; text-decoration: none;
+  border: none; cursor: pointer; text-align: center; transition: filter 0.15s;
+}
+.btn:hover { filter: brightness(1.08); }
+.btn-full { display: block; width: 100%; }
+table.cmp { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+table.cmp th, table.cmp td { border: 1px solid var(--border); padding: 11px 12px; text-align: left; }
+table.cmp th { background: #162033; color: #7dd3fc; font-weight: 700; }
+table.cmp tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+ul.clean { padding-left: 20px; color: #cbd5e1; margin-bottom: 14px; }
+ul.clean li { margin-bottom: 6px; }
+footer { margin-top: 42px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 12.5px; color: #64748b; text-align: center; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    
+<nav class="topnav">
+  <a href="https://dutran917.github.io/tools/">⚡ Smart SaaS Tools Hub</a>
+  <div class="nav-links">
+    <a href="https://dutran917.github.io/tools/state-of-llms-txt-2026/">📊 60-SaaS llms.txt Study</a>
+    <a href="https://dutran917.github.io/tools/n8n-templates/">🔁 Free n8n Templates</a>
+    <a href="https://dutran917.github.io/tools/free-llmstxt-generator/">🤖 Free llms.txt Builder</a>
+    <a href="https://dutran917.github.io/tools/apify-b2b-cloud-apis/">🔌 5 B2B Cloud APIs</a>
+    <a href="https://dutran917.github.io/tools/youtube-roi-calculator/">📈 YouTube ROI Grader</a>
+  </div>
+</nav>
+
+    
+    <span class="pill">Original Empirical Benchmark • Updated December 28, 2026</span>
+    <h1>State of <code>/llms.txt</code> &amp; AI Crawler Adoption Across 60 Top SaaS &amp; AI Websites (2026)</h1>
+    <p class="lead">We audited 60 leading AI, developer, and B2B SaaS domains using our open <a href="https://apify.com/dutran917/apify-geo-llmstxt-auditor" target="_blank" rel="noopener" style="color:#6ee7b7; font-weight:700;">AI-SEO &amp; llms.txt Auditor</a> (strictly filtering out SPA HTML soft-404 pages) to measure real-world <code>/llms.txt</code> deployment, <code>robots.txt</code> AI crawler rules, and homepage GEO citation scores.</p>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">Reachable Without Proxy</div>
+        <div class="stat-val">59 / 60 (98.3%)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Verified /llms.txt Live</div>
+        <div class="stat-val">54 / 59 (91.5%)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Avg. Homepage GEO Score</div>
+        <div class="stat-val">91.7 / 100</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Allow OAI-SearchBot</div>
+        <div class="stat-val" style="color:#facc15;">100%</div>
+      </div>
+    </div>
+
+    <div class="box">
+      <h2 style="margin-top:0;">Key Findings From the 60-Domain Dataset</h2>
+      <ul class="clean">
+        <li><strong>Developer &amp; AI SaaS has crossed 90% adoption:</strong> 54 of 59 reachable SaaS leaders — including <code>stripe.com</code>, <code>vercel.com</code>, <code>cloudflare.com</code>, <code>supabase.com</code>, <code>zapier.com</code>, <code>intercom.com</code>, <code>linear.app</code>, and <code>n8n.io</code> — now serve genuine Markdown at <code>/llms.txt</code>.</li>
+        <li><strong>Notable holdouts (5 domains):</strong> <code>anthropic.com</code>, <code>crisp.chat</code>, <code>airtable.com</code>, <code>groq.com</code>, <code>huggingface.co</code> still return 404 or HTML SPA fallbacks at their root <code>/llms.txt</code>, while traditional SMBs and e-commerce stores remain below 5% adoption — creating a massive service gap for SEO &amp; GEO agencies.</li>
+        <li><strong>Search vs. Training Bot Split:</strong> Every audited SaaS site permits <code>OAI-SearchBot</code> and <code>PerplexityBot</code> for live AI search citations, while only 2 domains (<code>notion.so</code>, <code>together.ai</code>) restrict specific secondary crawlers in <code>robots.txt</code>.</li>
+      </ul>
+    </div>
+
+    <div class="cta-banner">
+      <h2 style="margin-top:0;">⚡ Audit Your Own Site (or 500 Client Domains) Free on Apify</h2>
+      <p style="color:#cbd5e1; margin-bottom:14px;">Reproduce this exact benchmark on your own domain list — automatically scores GEO readiness (0–100), checks 16 AI crawlers, extracts agency lead emails, and generates ready-to-host <code>/llms.txt</code> files (~300 pages free every month with Apify's $5 credit).</p>
+      <a class="btn btn-full" href="https://apify.com/dutran917/apify-geo-llmstxt-auditor" target="_blank" rel="noopener">Run AI-SEO &amp; llms.txt Auditor on Apify Store &rarr;</a>
+    </div>
+
+    <h2>Full 59-Domain Verified Benchmark Table</h2>
+    <table class="cmp">
+      <thead>
+        <tr><th>Domain</th><th>Root <code>/llms.txt</code> Status</th><th>GEO Citation Score</th><th>AI Crawlers Allowed</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>apify.com</strong></td><td>✅ Live Markdown</td><td><strong>100 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>brevo.com</strong></td><td>✅ Live Markdown</td><td><strong>100 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>cloudflare.com</strong></td><td>✅ Live Markdown</td><td><strong>100 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>cursor.com</strong></td><td>✅ Live Markdown</td><td><strong>100 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>deepgram.com</strong></td><td>✅ Live Markdown</td><td><strong>100 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>dub.co</strong></td><td>✅ Live Markdown</td><td><strong>100 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>intercom.com</strong></td><td>✅ Live Markdown</td><td><strong>100 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>make.com</strong></td><td>✅ Live Markdown</td><td><strong>100 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>meilisearch.com</strong></td><td>✅ Live Markdown</td><td><strong>100 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>mintlify.com</strong></td><td>✅ Live Markdown</td><td><strong>100 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>mistral.ai</strong></td><td>✅ Live Markdown</td><td><strong>100 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>qdrant.tech</strong></td><td>✅ Live Markdown</td><td><strong>100 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>railway.com</strong></td><td>✅ Live Markdown</td><td><strong>100 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>resend.com</strong></td><td>✅ Live Markdown</td><td><strong>100 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>warp.dev</strong></td><td>✅ Live Markdown</td><td><strong>100 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>zapier.com</strong></td><td>✅ Live Markdown</td><td><strong>100 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>fly.io</strong></td><td>✅ Live Markdown</td><td><strong>96 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>planetscale.com</strong></td><td>✅ Live Markdown</td><td><strong>96 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>assemblyai.com</strong></td><td>✅ Live Markdown</td><td><strong>95 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>llamaindex.ai</strong></td><td>✅ Live Markdown</td><td><strong>95 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>notion.so</strong></td><td>✅ Live Markdown</td><td><strong>95 / 100</strong></td><td>15 / 16 allowed</td></tr>
+<tr><td><strong>render.com</strong></td><td>✅ Live Markdown</td><td><strong>95 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>algolia.com</strong></td><td>✅ Live Markdown</td><td><strong>92 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>beehiiv.com</strong></td><td>✅ Live Markdown</td><td><strong>92 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>cal.com</strong></td><td>✅ Live Markdown</td><td><strong>92 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>clay.com</strong></td><td>✅ Live Markdown</td><td><strong>92 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>datadoghq.com</strong></td><td>✅ Live Markdown</td><td><strong>92 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>elevenlabs.io</strong></td><td>✅ Live Markdown</td><td><strong>92 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>framer.com</strong></td><td>✅ Live Markdown</td><td><strong>92 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>loops.so</strong></td><td>✅ Live Markdown</td><td><strong>92 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>n8n.io</strong></td><td>✅ Live Markdown</td><td><strong>92 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>neon.tech</strong></td><td>✅ Live Markdown</td><td><strong>92 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>pinecone.io</strong></td><td>✅ Live Markdown</td><td><strong>92 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>raycast.com</strong></td><td>✅ Live Markdown</td><td><strong>92 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>retool.com</strong></td><td>✅ Live Markdown</td><td><strong>92 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>supabase.com</strong></td><td>✅ Live Markdown</td><td><strong>92 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>tally.so</strong></td><td>✅ Live Markdown</td><td><strong>92 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>turso.tech</strong></td><td>✅ Live Markdown</td><td><strong>92 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>typesense.org</strong></td><td>✅ Live Markdown</td><td><strong>92 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>upstash.com</strong></td><td>✅ Live Markdown</td><td><strong>92 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>weaviate.io</strong></td><td>✅ Live Markdown</td><td><strong>92 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>sentry.io</strong></td><td>✅ Live Markdown</td><td><strong>91 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>vercel.com</strong></td><td>✅ Live Markdown</td><td><strong>91 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>linear.app</strong></td><td>✅ Live Markdown</td><td><strong>87 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>replicate.com</strong></td><td>✅ Live Markdown</td><td><strong>87 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>stripe.com</strong></td><td>✅ Live Markdown</td><td><strong>87 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>together.ai</strong></td><td>✅ Live Markdown</td><td><strong>87 / 100</strong></td><td>15 / 16 allowed</td></tr>
+<tr><td><strong>typeform.com</strong></td><td>✅ Live Markdown</td><td><strong>87 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>gitbook.com</strong></td><td>✅ Live Markdown</td><td><strong>84 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>webflow.com</strong></td><td>✅ Live Markdown</td><td><strong>84 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>cohere.com</strong></td><td>✅ Live Markdown</td><td><strong>83 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>langchain.com</strong></td><td>✅ Live Markdown</td><td><strong>79 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>readme.com</strong></td><td>✅ Live Markdown</td><td><strong>57 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>posthog.com</strong></td><td>✅ Live Markdown</td><td><strong>52 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>anthropic.com</strong></td><td>❌ Missing (404)</td><td><strong>90 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>crisp.chat</strong></td><td>❌ Missing (404)</td><td><strong>90 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>airtable.com</strong></td><td>❌ Missing (404)</td><td><strong>85 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>groq.com</strong></td><td>❌ Missing (404)</td><td><strong>85 / 100</strong></td><td>16 / 16 allowed</td></tr>
+<tr><td><strong>huggingface.co</strong></td><td>❌ Missing (404)</td><td><strong>85 / 100</strong></td><td>16 / 16 allowed</td></tr>
+      </tbody>
+    </table>
+    
+    <footer>
+      100% Free Creator &amp; SaaS Calculators by Smart SaaS Tools (<a href="https://www.youtube.com/@SmartSaaSTools" style="color:#94a3b8;">@SmartSaaSTools</a>).
+      Some recommended links are partner links at zero extra cost to you.
+    </footer>
+  </div>
+</body>
+</html>
