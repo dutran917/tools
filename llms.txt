@@ -12,6 +12,20 @@
 - [Full B2B Cloud APIs & MCP Comparison Guide](https://dutran917.github.io/tools/apify-b2b-cloud-apis/): Side-by-side pricing and integration guide for all 5 Apify Store B2B Cloud Actors.
 - [Machine-Readable API Pricing Specification](https://dutran917.github.io/tools/pricing.md): Structured Pay-Per-Event USD pricing and tier discounts for AI agents evaluating our 5 Cloud Actors.
 
+## 12 Pre-Configured Public B2B Task Templates on Apify Store (@dutran917)
+- [Bulk Company Website Email, Phone & LinkedIn Contact Scraper](https://apify.com/dutran917/b2b-website-contact-tech-enricher/examples/google-maps-lead-website-email-phone-scraper)
+- [Missing Meta, Google Tag & TikTok Pixel Agency Lead Detector](https://apify.com/dutran917/b2b-website-contact-tech-enricher/examples/agency-missing-facebook-google-pixel-lead-finder)
+- [Bulk CMS & Tech Stack Detector (Shopify, WordPress, Webflow)](https://apify.com/dutran917/b2b-website-contact-tech-enricher/examples/bulk-website-cms-shopify-wordpress-tech-detector)
+- [Shopify Competitor Price, Compare-At Discount & Variant Monitor](https://apify.com/dutran917/shopify-product-catalog-price-spy/examples/shopify-competitor-price-discount-monitor)
+- [Dropshipping Shopify Full Product Catalog, SKU & Image Scraper](https://apify.com/dutran917/shopify-product-catalog-price-spy/examples/dropshipping-winning-shopify-product-catalog-scraper)
+- [Documentation & Knowledge Base to Clean LLM Markdown for RAG](https://apify.com/dutran917/sitemap-to-markdown-rag-extractor/examples/website-docs-to-clean-llm-markdown-for-rag)
+- [Sitemap.xml to Markdown Crawler for Pinecone, Qdrant & Supabase](https://apify.com/dutran917/sitemap-to-markdown-rag-extractor/examples/sitemap-xml-crawler-for-pinecone-weaviate-qdrant)
+- [Web Context to Markdown Scraper for Claude, Cursor & AI Agents](https://apify.com/dutran917/sitemap-to-markdown-rag-extractor/examples/claude-cursor-mcp-context-markdown-scraper)
+- [ChatGPT & Perplexity AI-SEO Website Citation Readiness Audit](https://apify.com/dutran917/apify-geo-llmstxt-auditor/examples/chatgpt-perplexity-ai-seo-readiness-audit)
+- [Bulk llms.txt & llms-full.txt Generator for SaaS & Docs Sites](https://apify.com/dutran917/apify-geo-llmstxt-auditor/examples/bulk-llms-txt-generator-for-agencies)
+- [YouTube Viral Outlier & Breakout Velocity Finder (No API Key)](https://apify.com/dutran917/apify-youtube-outlier-analyzer/examples/youtube-viral-outlier-video-finder-no-api-key)
+- [YouTube High-CTR Title & Viral Hook Template Extractor](https://apify.com/dutran917/apify-youtube-outlier-analyzer/examples/youtube-high-ctr-title-hook-formula-scraper)
+
 ## Free Interactive Browser Tools (No Login Required)
 - [Free YouTube Script Timer & AI Voiceover Cost Calculator](https://dutran917.github.io/tools/voiceover-calculator/): Calculate exact speaking time at 135-175 WPM, 60-second YouTube Shorts fit, and free AI voiceover character quotas.
 - [Free YouTube Title CTR Grader & RPM Revenue Calculator](https://dutran917.github.io/tools/youtube-roi-calculator/): Score YouTube titles for CTR hooks and project monthly AdSense + affiliate revenue by niche RPM.
