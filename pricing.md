@@ -31,10 +31,10 @@ Every Apify account includes $5.00/month in free platform credits (no custom inf
 - Store tier discounts: Starter $2.70/1k | Scale $2.40/1k | Business $2.10/1k
 - Output: Recursive sitemap.xml discovery + noise-stripped semantic LLM Markdown with word and estimated LLM token counts for RAG pipelines and Vector DBs.
 
-### 4. AI-SEO / GEO Citation Auditor & llms.txt Bulk Generator
+### 4. AI-SEO & llms.txt Auditor
 - Endpoint: https://apify.com/dutran917/apify-geo-llmstxt-auditor
-- Events: `PAGE_AUDITED` ($0.015 / page = $15.00 per 1,000 pages) | `LLMS_TXT_GENERATED` ($0.05 / generated llms.txt bundle)
-- Output: Bulk agency GEO readiness score (0-100), 16 AI crawler rules in robots.txt, JSON-LD schema audit, B2B contact emails, and ready-to-host `/llms.txt` + `/llms-full.txt`.
+- Events: `PAGE_AUDITED` ($0.004 / page = $4.00 per 1,000 pages) | `LLMS_TXT_GENERATED` ($0.01 / generated llms.txt bundle)
+- Output: Bulk agency GEO readiness score (0-100), 16 AI crawler rules in robots.txt, root + `docs.*` subdomain `/llms.txt` verification, JSON-LD schema audit, B2B contact emails, and ready-to-host `/llms.txt` + `/llms-full.txt`.
 
 ### 5. YouTube Outlier Video, Viral Velocity & Hook Formula Finder
 - Endpoint: https://apify.com/dutran917/apify-youtube-outlier-analyzer
