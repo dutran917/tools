@@ -10,7 +10,7 @@
   <meta property="og:description" content="Empirical audit of 60 leading AI & DevTools websites (root + docs.* subdomains): 93.2% serve a verified llms.txt file and average 91.9/100 on GEO readiness." />
   <meta property="og:url" content="https://dutran917.github.io/tools/state-of-llms-txt-2026/" />
   <meta property="og:type" content="website" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://dutran917.github.io/tools/#org", "name": "Smart SaaS Tools & B2B Cloud APIs", "url": "https://dutran917.github.io/tools/", "sameAs": ["https://github.com/dutran917", "https://apify.com/dutran917", "https://apify.com/dutran917/b2b-website-contact-tech-enricher", "https://apify.com/dutran917/shopify-product-catalog-price-spy", "https://apify.com/dutran917/sitemap-to-markdown-rag-extractor", "https://apify.com/dutran917/apify-geo-llmstxt-auditor", "https://apify.com/dutran917/apify-youtube-outlier-analyzer", "https://www.youtube.com/@SmartSaaSTools", "https://bsky.app/profile/ductcp.bsky.social"]}, {"@type": "Article", "headline": "2026 Benchmark: /llms.txt Adoption Across 60 Leading AI & DevTools Sites", "description": "Empirical audit of 60 leading AI & DevTools websites (root + docs.* subdomains): 93.2% serve a verified llms.txt file and average 91.9/100 on GEO readiness.", "url": "https://dutran917.github.io/tools/state-of-llms-txt-2026/", "datePublished": "2026-12-27", "dateModified": "2026-12-28", "author": {"@type": "Person", "name": "Du Trần", "url": "https://github.com/dutran917"}, "publisher": {"@id": "https://dutran917.github.io/tools/#org"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://dutran917.github.io/tools/#org", "name": "Smart SaaS Tools & B2B Cloud APIs", "url": "https://dutran917.github.io/tools/", "sameAs": ["https://github.com/dutran917", "https://github.com/dutran917/ai-seo-llmstxt-mcp-server", "https://github.com/dutran917/youtube-outlier-mcp-server", "https://apify.com/dutran917", "https://apify.com/dutran917/b2b-website-contact-tech-enricher", "https://apify.com/dutran917/shopify-product-catalog-price-spy", "https://apify.com/dutran917/sitemap-to-markdown-rag-extractor", "https://apify.com/dutran917/apify-geo-llmstxt-auditor", "https://apify.com/dutran917/apify-youtube-outlier-analyzer", "https://www.youtube.com/@SmartSaaSTools", "https://bsky.app/profile/ductcp.bsky.social"]}, {"@type": "Article", "headline": "2026 Benchmark: /llms.txt Adoption Across 60 Leading AI & DevTools Sites", "description": "Empirical audit of 60 leading AI & DevTools websites (root + docs.* subdomains): 93.2% serve a verified llms.txt file and average 91.9/100 on GEO readiness.", "url": "https://dutran917.github.io/tools/state-of-llms-txt-2026/", "datePublished": "2026-12-27", "dateModified": "2026-12-28", "author": {"@type": "Person", "name": "Du Trần", "url": "https://github.com/dutran917"}, "publisher": {"@id": "https://dutran917.github.io/tools/#org"}}]}</script>
   <style>
 :root {
   --bg: #090d16;
@@ -129,6 +129,22 @@ footer { margin-top: 42px; padding-top: 18px; border-top: 1px solid var(--border
         <li><strong>Scope matters — AI &amp; DevTools have hit near-universal adoption (93.2%):</strong> Across AI-native and developer-first companies (<code>stripe.com</code>, <code>vercel.com</code>, <code>cloudflare.com</code>, <code>supabase.com</code>, <code>linear.app</code>, <code>n8n.io</code>, <code>resend.com</code>), 54 serve plain Markdown directly at root <code>/llms.txt</code>. By contrast, non-technical SMB, local service, and traditional e-commerce websites still sit below 5% adoption.</li>
         <li><strong>Why checking <code>docs.*</code> subdomains is critical:</strong> <code>anthropic.com/llms.txt</code> returns an HTML 404 at the marketing root, yet probing <code>docs.anthropic.com/llms.txt</code> resolves cleanly (<code>HTTP 200</code>, <code>text/plain</code>) to <code>platform.claude.com/docs/llms.txt</code>.</li>
         <li><strong>Remaining holdouts (4 domains) &amp; redirect quirks:</strong> <code>crisp.chat</code>, <code>airtable.com</code>, <code>groq.com</code>, <code>huggingface.co</code> returned 404 across both root and standard <code>docs.*</code> subdomains, and <code>cursor.com/llms.txt</code> exhibited a cross-domain redirect anomaly during crawl testing.</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <h2>Open-Source MCP Servers &amp; Glama Inspector Listings (Claude, Cursor &amp; VS Code)</h2>
+      <ul class="clean">
+        <li>
+          <strong>AI-SEO (GEO) &amp; llms.txt Auditor MCP Server:</strong>
+          <a href="https://github.com/dutran917/ai-seo-llmstxt-mcp-server" target="_blank" rel="noopener" style="color:#7dd3fc; font-weight:700;">GitHub (dutran917/ai-seo-llmstxt-mcp-server)</a> &middot;
+          <a href="https://glama.ai/mcp/servers/dutran917/ai-seo-llmstxt-mcp-server" target="_blank" rel="noopener" style="color:#6ee7b7; font-weight:700;">Inspect on Glama MCP Directory</a>
+        </li>
+        <li>
+          <strong>YouTube Outlier Video &amp; Hook Finder MCP Server:</strong>
+          <a href="https://github.com/dutran917/youtube-outlier-mcp-server" target="_blank" rel="noopener" style="color:#7dd3fc; font-weight:700;">GitHub (dutran917/youtube-outlier-mcp-server)</a> &middot;
+          <a href="https://glama.ai/mcp/servers/dutran917/youtube-outlier-mcp-server" target="_blank" rel="noopener" style="color:#6ee7b7; font-weight:700;">Inspect on Glama MCP Directory</a>
+        </li>
       </ul>
     </div>
 
