@@ -105,8 +105,8 @@ footer { margin-top: 42px; padding-top: 18px; border-top: 1px solid var(--border
     <p class="lead">Download ready-to-import <code>.json</code> workflows for <strong>n8n</strong> (self-hosted or cloud) and 1-block <strong>MCP Server configs</strong> powered by our Pay-Per-Event Apify Cloud Actors (runs free inside Apify's monthly $5 credit).</p>
 
     <div class="box">
-      <h2 style="margin-top:0;">1. Weekly YouTube Outlier Video &amp; Hook Scraper &rarr; Google Sheets</h2>
-      <p style="color:#cbd5e1; margin-bottom:12px;">Every Monday at 8:00 AM, scans your niche keywords for pure <strong>Long-Form (&gt; 61s)</strong> breakout videos outperforming niche median velocity by <strong>2.2x–40x+</strong> (zero YouTube API key required) and appends fill-in-the-blank hook templates straight into Google Sheets.</p>
+      <h2 style="margin-top:0;">1. Weekly YouTube Outlier Video &amp; Hook Scraper v1.1 &rarr; Google Sheets</h2>
+      <p style="color:#cbd5e1; margin-bottom:12px;">Every Monday at 8:00 AM, scans your niche keywords for pure <strong>Long-Form</strong> breakout videos (InnerTube <code>reelWatchEndpoint</code> filter excludes 3-minute Shorts) outperforming niche median velocity by <strong>2.2x–40x+</strong>, computes marginal <code>viewsPerDaySinceLastCheck</code> &amp; <code>tractionStatus</code> (<code>GAINING_TRACTION</code> vs <code>FADING_SPIKE</code>) against prior Monday rows, and appends fill-in-the-blank hook templates straight into Google Sheets.</p>
       <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap:10px;">
         <a class="btn" href="https://dutran917.github.io/tools/n8n-templates/youtube-outlier-finder-to-google-sheets.json" download>⬇️ Download n8n JSON Workflow</a>
         <a class="btn" style="background:#38bdf8;" href="https://apify.com/dutran917/apify-youtube-outlier-analyzer" target="_blank" rel="noopener">View Actor on Apify Store &rarr;</a>
